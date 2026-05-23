@@ -72,6 +72,7 @@ O projeto foi estruturado em:
 - Seções independentes para:
   - benefícios
   - processo
+  - diferenciais
   - depoimentos
   - calculadora ROI
   - formulário
